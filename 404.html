@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>الصفحة دي مش موجودة — حضور</title>
+<title>حضور — الموقع الجديد</title>
 <link rel="canonical" href="https://hudoor-97a.pages.dev/">
 <meta http-equiv="refresh" content="0; url=https://hudoor-97a.pages.dev/">
-<script>location.replace("https://hudoor-97a.pages.dev/");</script>
+<script>
+(function () {
+  var p = location.pathname.replace(/^\/+/, "");
+  var url = "https://hudoor-97a.pages.dev/" + p;
+  var c = document.querySelector('link[rel="canonical"]');
+  if (c) { c.setAttribute("href", url); }
+  var a = document.getElementById("go");
+  if (a) { a.setAttribute("href", url); a.textContent = url; }
+  location.replace(url);
+})();
+</script>
 </head>
 <body style="font-family:system-ui,Tahoma,Arial,sans-serif;text-align:center;padding:40px 20px;line-height:1.9">
-<p>الصفحة دي مش موجودة. موقع حضور على <a href="https://hudoor-97a.pages.dev/">hudoor-97a.pages.dev</a></p>
+<p>الصفحة دي مش موجودة هنا. موقع حضور على</p>
+<p><a id="go" href="https://hudoor-97a.pages.dev/">https://hudoor-97a.pages.dev/</a></p>
 </body>
 </html>
